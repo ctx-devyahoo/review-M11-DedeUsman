@@ -10,7 +10,7 @@
 
 ## 1. Permasalahan
 
-Penyakit tanaman dapat menurunkan hasil panen petani, tetapi tidak semua petani punya akses ke ahli penyakit tanaman untuk memeriksa daun yang sakit. Jika penyakit bisa dikenali otomatis dari foto daun menggunakan ponsel, petani bisa mengambil tindakan lebih cepat.
+Pada saat melakukan stock opname atau pada saat mencari dan menghitung barang yang diperlukan terdapat kesultan. Seringkali label yang tertera pada barang tersebut berbeda quantitynya dengan actual
 
 **Jenis data:** gambar
 
@@ -18,7 +18,7 @@ Penyakit tanaman dapat menurunkan hasil panen petani, tetapi tidak semua petani 
 
 | | |
 |---|---|
-| **Judul paper** | Using Deep Learning for Image-Based Plant Disease Detection |
+| **Judul paper** | Using Deep Learning for Image-Based Quanity Calculation |
 | **Penulis & tahun** | Sharada P. Mohanty, David P. Hughes, Marcel Salathé (2016) |
 | **Jurnal / konferensi** | Frontiers in Plant Science, Vol. 7, Artikel 1419 |
 | **DOI / link paper** | https://doi.org/10.3389/fpls.2016.01419 |
@@ -26,11 +26,11 @@ Penyakit tanaman dapat menurunkan hasil panen petani, tetapi tidak semua petani 
 
 ## 3. Metode
 
-Paper ini memakai **Deep Learning**, yaitu Convolutional Neural Network (CNN) dengan dua arsitektur: AlexNet dan GoogLeNet. CNN dipilih karena mampu mempelajari ciri-ciri gambar (warna, bercak, tekstur daun) secara otomatis, tanpa harus ditentukan manual seperti pada Machine Learning klasik.
+Paper ini memakai **Deep Learning**, yaitu Convolutional Neural Network (CNN) dengan dua arsitektur: AlexNet dan GoogLeNet. CNN dipilih karena mampu mempelajari ciri-ciri gambar (Jenis barang, quanity) secara otomatis, tanpa harus ditentukan manual seperti pada Machine Learning klasik.
 
 ## 4. Alur Proses
 
-1. **Data:** dataset PlantVillage berisi 54.306 foto daun dari 14 jenis tanaman dan 26 penyakit (plus daun sehat).
+1. **Data:** dataset PlantVillage berisi 54.306 foto barang (finish good) .
 2. **Pra-pemrosesan:** gambar disiapkan dalam tiga versi, yaitu berwarna, grayscale, dan tersegmentasi (latar belakang dihilangkan).
 3. **Pemodelan:** CNN AlexNet dan GoogLeNet dilatih untuk mengklasifikasikan pasangan tanaman–penyakit.
 4. **Evaluasi:** model diuji dengan data uji terpisah. Akurasi terbaik mencapai **99,35%**.
