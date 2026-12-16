@@ -25,11 +25,11 @@ Pada saat melakukan stock opname atau pada saat mencari dan menghitung barang ya
 
 ## 3. Metode
 
-Paper ini memakai **Deep Learning**, yaitu Convolutional Neural Network (CNN) dengan dua arsitektur: AlexNet dan GoogLeNet. CNN dipilih karena mampu mempelajari ciri-ciri gambar (Jenis barang, quanity) secara otomatis, tanpa harus ditentukan manual seperti pada Machine Learning klasik.
+Paper ini memakai **Deep Learning**, yaitu Convolutional Neural Network (CNN) dengan dua arsitektur: AlexNet dan GoogLeNet. CNN dipilih karena mampu mempelajari ciri-ciri gambar (Jenis barang, quantity) secara otomatis, tanpa harus ditentukan manual seperti pada Machine Learning klasik.
 
 ## 4. Alur Proses
 
-1. **Data:** dataset PlantVillage berisi 54.306 foto barang (finish good) .
+1. **Data:** dataset Warehouse Inventory berisi 54.306 foto barang (finish good) .
 2. **Pra-pemrosesan:** gambar disiapkan dalam tiga versi, yaitu berwarna, grayscale, dan tersegmentasi (latar belakang dihilangkan).
 3. **Pemodelan:** CNN AlexNet dan GoogLeNet dilatih untuk mengklasifikasikan pasangan tanaman–penyakit.
 4. **Evaluasi:** model diuji dengan data uji terpisah. Akurasi terbaik mencapai **99,35%**.
@@ -42,17 +42,17 @@ Paper ini memakai **Deep Learning**, yaitu Convolutional Neural Network (CNN) de
 
 ## 6. Keterbatasan
 
-- Foto diambil di laboratorium dengan latar belakang seragam.
+- Foto diambil di gudang dengan latar belakang seragam.
 - Saat diuji dengan foto dari kondisi nyata, akurasi turun menjadi sekitar **31,4%**.
 - Perlu data yang lebih beragam agar bisa dipakai langsung di lapangan.
 
 ## 7. Insight
 
-Model yang sangat akurat di laboratorium belum tentu bagus di dunia nyata. Untuk mini project, saya perlu memastikan data latih mirip dengan kondisi saat model dipakai, misalnya menambah foto daun yang diambil langsung di kebun dengan pencahayaan dan latar belakang yang berbeda-beda.
+Model yang sangat akurat pada saat testing belum tentu bagus di dunia nyata. Untuk mini project, saya perlu memastikan data latih mirip dengan kondisi saat model dipakai, misalnya menambah foto daun yang diambil langsung di gudang dengan pencahayaan dan latar belakang yang berbeda-beda.
 
 ## 8. Uji Coba di Google Colab
 
-**Notebook yang dicoba:** (contoh) notebook klasifikasi PlantVillage dengan CNN di Google Colab.
+**Notebook yang dicoba:** (contoh) notebook klasifikasi Gudang dengan CNN di Google Colab.
 
 *(Di sini mahasiswa menempelkan screenshot hasil, misalnya grafik akurasi atau contoh prediksi.)*
 
