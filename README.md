@@ -1,4 +1,4 @@
-# Review Paper dan GitHub: Deteksi Penyakit Tanaman dari Foto Daun
+# Review Paper dan GitHub: Deteksi Jenis dan Quantity Barang di Gudang
 
 > **Catatan:** Topik PlantVillage sudah dibahas di materi, jadi **jangan dipakai** untuk tugas Anda. Pilih permasalahan dan referensi Anda sendiri.
 
